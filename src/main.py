@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from src.api import portfolio
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Advanced Portfolio Simulation Engine",
     description="A robust engine for portfolio simulation using Monte Carlo analysis.",
